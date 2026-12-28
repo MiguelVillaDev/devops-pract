@@ -5,7 +5,7 @@ import { userData } from './data.js';
 @Injectable()
 export class AppService {
   getHello(): string {
-    return 'Hello World!';
+    return 'Hola mundo!';
   }
 
   getAllUsers(): Array<UserData> {
